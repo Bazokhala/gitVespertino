@@ -2,3 +2,5 @@ pinguino
 loro
 aguila
 peuco
+gallina
+papagayo
